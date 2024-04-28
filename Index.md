@@ -6,4 +6,4 @@ Here you can learn about the Thirty Dollar Website format and my custom "TDWex" 
 [Link here.](https://github.com/t1stm/ThirtyDollarTools/wiki/The-Thirty-Dollar-Save-File)
 
 ## Link to the TDWex custom extension.
-[Link here.](https://github.com/t1stm/ThirtyDollarTools/wiki/The-TDWex-fomat-(ThirtyDollarTools-Custom-Extensions)
+[Link here.](https://github.com/t1stm/ThirtyDollarTools/wiki/The-TDWex-fomat-(ThirtyDollarTools-Custom-Extensions))
