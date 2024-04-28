@@ -74,7 +74,12 @@ boom| # when pressing the number 1 in the visualizer, it seeks to the last boom.
 # TDWex Modifiers
 
 ## The Pan Modifier
-This is a new addition to sounds. This modifier pans the audio of the sample for the left and right channels. It accepts values from `-1` (100% left - 0% right) to `1` (100% right - 0% left), and by default it's set to `0` (equal audio on both channels) on all events. This addition is the only save breaking addition from the Thirty Dollar Tools, but in my opinion it should be added to the Thirty Dollar Website itself. Here's an example on how to use it.
+This is a new addition to sounds. This modifier pans the audio of the sample for the left and right channels. It uses the `^` "caret" symbol.
+
+### Values
+It accepts values from `-1` (100% left - 0% right) to `1` (100% right - 0% left), and by default it's set to `0` (equal audio on both channels) on all events. This addition is the only save breaking addition from the Thirty Dollar Tools, but in my opinion it should be added to the Thirty Dollar Website itself. Here's an example on how to use it.
+
+### Usage
 
 ```ruby
 boom@1%150^1| # a boom pitched 1 semitone up, with a volume of 150% playing only on the right channel |
