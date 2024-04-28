@@ -122,3 +122,7 @@ It's saved like this: `|!bg@#abacad,1|`. Changes the background color after a gi
 
 ### The Pulse Action
 It's saved like this: `|!pulse@1,1|` `|!pulse@x,y|`. Quickly zooms in and out the screen for `x` times, with `y` frequency in beats.
+
+### The Divider Action
+It's saved like this: `|!divider` or ```|!divider
+|``` when there are events after the divider. All events after it are placed on a new line.
