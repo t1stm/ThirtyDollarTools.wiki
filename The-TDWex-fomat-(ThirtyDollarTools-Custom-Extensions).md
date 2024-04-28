@@ -87,3 +87,8 @@ boom@1%150^-1| # a boom pitched 1 semitone up, with a volume of 150% playing onl
 boom@-1%120^0.8| # a boom pitched 1 semitone down, with a volume of 120% mostly audible on the right channel, but can be still heard from the left channel|
 boom@-1%120^-0.8| # a boom pitched 1 semitone down, with a volume of 120% mostly audible on the left channel, but can be still heard from the right channel|
 ```
+
+## The Divide Value Scale
+All events that support addition and multiplication, also support division with the `/` slash symbol in the ThirtyDollarTools
+Example:
+`|!speed@3@x|boom|boom|boom|boom|!speed@3@/|`
