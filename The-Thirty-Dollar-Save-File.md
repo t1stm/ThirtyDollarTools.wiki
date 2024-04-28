@@ -73,3 +73,4 @@ A sound can also have `=` as a value which looks like this: `|_pause=4|`. When t
 A sound event always takes up one beat unless if it's followed by a `|!combine|` action. When a `|!combine|` action is used the sound doesn't increment the placement timer and the next sound is played at the same time.
 
 # The Action Event
+If you're reading this, I'll add this section later.
