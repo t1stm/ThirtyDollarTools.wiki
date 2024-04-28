@@ -14,7 +14,7 @@ This isn't really an event, but given how the Thirty Dollar Website parses seque
 ```ruby
 # 
 Epic commented information here. Feast your eyes upon thee commenteer.
-Multiple lines are supported until a pipe has invaded the castle
+Multiple lines are supported until a pipe has invaded the castle.
 On no! A pipe symbol, run! |
 
 !speed@128|!speed@2@x|
