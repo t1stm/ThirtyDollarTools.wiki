@@ -116,4 +116,4 @@ It's saved like this: `|!flash|`. It briefly flashes the screen white. It doesn'
 It's saved like this: `|!bg@#abacad,1|`. Changes the background color after a given time. The format is the color you want to change to in hex, separated by a comma and then the time in seconds the change will take to complete.
 
 ### The Pulse Action
-It's saved like this: `|!pulse@1,1|` `|!pulse@x,y|`. Quickly zooms in and out the screen for x times, with y frequency in beats.
+It's saved like this: `|!pulse@1,1|` `|!pulse@x,y|`. Quickly zooms in and out the screen for `x` times, with `y` frequency in beats.
