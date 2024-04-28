@@ -53,7 +53,7 @@ cool_sound|cool_sound@-2|!combine|cool_sound@4%50| # and continuing ...
 This event acts like the Thirty Dollar Website's `|!cut|` event but only cuts the sound you specify.
 Example:
 
-```
+```ruby
 boom|!combine|mariopaint_car|!combine|mariopaint_plane|!combine|mariopaint_flower|
 #icut(boom)|# cuts the boom |
 _pause|
