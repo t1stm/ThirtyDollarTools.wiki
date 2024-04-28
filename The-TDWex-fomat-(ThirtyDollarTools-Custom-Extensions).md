@@ -4,7 +4,7 @@ This wiki page explains all custom events only present in the [_**Thirty Dollar 
 ## Format
 The formatting of the events is a bit different to not fully break compatibility with the Thirty Dollar Website. Custom events start with `#` instead of `!` and those that allow setting values, use parenthesis `()`. This is so that the Thirty Dollar Website doesn't recognize them as sounds and try to parse them, which will result in an error.
 
-Currently the only way to use these custom events is to edit the TDW sequence files directly, but in the near future, the [Thirty Dollar Visualizer](https://github.com/t1stm/ThirtyDollarTools/blob/master/ThirtyDollarVisualizer/README.md) will support editing sequences and will also include support for the TDWex events.
+Currently the only way to use these custom events is to edit the TDW sequence files directly, but in the near future, the [Thirty Dollar Visualizer](https://github.com/t1stm/ThirtyDollarTools/blob/master/ThirtyDollarVisualizer/README.md) will support editing sequences and the editor will also include support for the TDWex events.
 
 # TDWex Events
 
