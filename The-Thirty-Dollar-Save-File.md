@@ -70,6 +70,6 @@ The % value here represents the sound's individual volume. When played, the soun
 A sound can also have `=` as a value which looks like this: `|_pause=4|`. When this value is set, the sound is repeated as many times as specified.
 
 ## Behavior
-A sound event always takes up one beat unless if it's followed by a `|!combine|` event. When a `|!combine|` event is used the sound doesn't increment the placement timer and the next sound is played at the same time.
+A sound event always takes up one beat unless if it's followed by a `|!combine|` action. When a `|!combine|` action is used the sound doesn't increment the placement timer and the next sound is played at the same time.
 
 # The Action Event
