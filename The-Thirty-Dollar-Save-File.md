@@ -14,7 +14,7 @@ You have created something on the Thirty Dollar Website and want to save it. You
 
 The _"code"_ you just saw is a snippet of my first serious TDW cover without any custom formatting. This wiki page will explain everything that the Thirty Dollar Website can read, and play. I'll use this snippet to explain everything down below, so if you ever wonder what something came from, it's from the snippet above.
 
-# The Main Content
+# Types of Events
 
 In the Thirty Dollar Website there are two types of _"events"_ which it can process. The website defines them as:
 - Sound
@@ -76,7 +76,8 @@ A sound event always takes up one beat unless if it's followed by a `|!combine|`
 These events affect playback in other ways. Some actions only affect the playback visually, and will be in another category.
 
 ## The Combine Action
-It's saved like this: `!combine`
+It's saved like this: `!combine`. By itself it doesn't do anything and multiple uses of it, won't make a difference. It makes a sound that has `|!combine|`
+after it to not change the placement timer.
 
 ## The Stop Action
 It's saved like this: `|!stop@4|` / `|!stop@0.25|` / `|!stop@n|`. When called, it makes it so that the next sound is played after n beats.
