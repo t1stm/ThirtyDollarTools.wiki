@@ -59,7 +59,7 @@ In the JSON file you can see two fields, which are important for the save format
 ## Sound Values
 
 ### The `@` value
-In the snippet above you can see many sounds like this one: `|🎸@-1|`
+In the sequence snippet I showed you at the start, you can see many sounds like this one: `|🎸@-1|`
 For all sounds the `@` value represents the pitch up/down. The pitch up / down percent is calculated with this formula: `(value / 12)^2`.
 
 ### The `%` value
