@@ -63,8 +63,12 @@ _pause|
 ## The Bookmark Event
 This event sets a bookmark in the Thirty Dollar Visualizer which points to where it's placed.
 Example:
-```
-boom|boom|boom|#bookmark(1)|boom| # when pressing the number 1 in the visualizer, it seeks to the last boom. |
+```ruby
+boom|
+boom|
+boom|
+#bookmark(1)|
+boom| # when pressing the number 1 in the visualizer, it seeks to the last boom. |
 ```
 
 # TDWex Modifiers
@@ -72,7 +76,7 @@ boom|boom|boom|#bookmark(1)|boom| # when pressing the number 1 in the visualizer
 ## The Pan Modifier
 This is a new addition to sounds. This modifier pans the audio of the sample for the left and right channels. It accepts values from `-1` (100% left - 0% right) to `1` (100% right - 0% left), and by default it's set to `0` (equal audio on both channels) on all events. This addition is the only save breaking addition from the Thirty Dollar Tools, but in my opinion it should be added to the Thirty Dollar Website itself. Here's an example on how to use it.
 
-```
+```ruby
 boom@1%150^1| # a boom pitched 1 semitone up, with a volume of 150% playing only on the right channel |
 boom@1%150^-1| # a boom pitched 1 semitone up, with a volume of 150% playing only on the left channel |
 boom@-1%120^0.8| # a boom pitched 1 semitone down, with a volume of 120% mostly audible on the right channel, but can be still heard from the left channel|
