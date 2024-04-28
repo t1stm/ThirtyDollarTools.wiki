@@ -105,7 +105,7 @@ It's saved like this: `|!speed@330|` `|!speed@50@+|` `|!speed@2@x|`. Changes the
 It's saved like this: `|!volume@90|` `|!volume@50@+|` `|!volume@0.9@x|`. Immediately changes the global volume for all next sounds.
 
 ## The Start Position Action
-It's saved like this: `!startpos`. Sets the starting position of the sequence to its current position.
+It's saved like this: `|!startpos|`. Sets the starting position of the sequence to its current position.
 
 ## Visual Actions
 
