@@ -5,7 +5,8 @@ You have created something on the Thirty Dollar Website and want to save it. You
 ```ruby
 !speed@177|!speed@4@x|!volume@100|!divider
 |_pause=4|!divider
-|!bg@#ef3325,1|!target@2|adofaikick|!combine|hammer|!combine|adofaicymbal|!combine|ride2|!combine|🎸@1|!combine|mariopaint_flower@1|!combine|mariopaint_luigi@-19%22.5|!combine|mariopaint_luigi@-16%22.5|mariopaint_flower@0|mariopaint_flower@1|!cut|mariopaint_flower@3|mariopaint_flower@1|_pause=2|_pause|!jump@2|!divider
+|!bg@#ef3325,1|!target@2|!divider
+|adofaikick|!combine|hammer|!combine|adofaicymbal|!combine|ride2|!combine|🎸@1|!combine|mariopaint_flower@1|!combine|mariopaint_luigi@-19%22.5|!combine|mariopaint_luigi@-16%22.5|mariopaint_flower@0|mariopaint_flower@1|!cut|mariopaint_flower@3|mariopaint_flower@1|_pause=2|_pause|!jump@2|!divider
 |adofaikick|!combine|hammer|!combine|adofaicymbal|!combine|ride2|!combine|🎸@1|!combine|mariopaint_flower@13|!combine|mariopaint_luigi@-17%22.5|!combine|mariopaint_luigi@-14%22.5|_pause|mariopaint_flower@11|_pause|mariopaint_flower@8|_pause|mariopaint_flower@5|_pause|mariopaint_flower@1|_pause|hammer|!combine|🎸@-1|_pause|hammer|!combine|🎸@-2|!combine|mariopaint_luigi@-17%22.5|!combine|mariopaint_luigi@-14%22.5|!combine|mariopaint_flower@1|_pause|!speed@2@x|hammer|!combine|🎸@-3|mariopaint_flower@3|mariopaint_flower@4|mariopaint_flower@5|!speed@0.5@x|!divider
 ```
 
