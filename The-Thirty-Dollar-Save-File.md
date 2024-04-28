@@ -70,14 +70,19 @@ The % value here represents the sound's individual volume. When played, the soun
 A sound can also have `=` as a value which looks like this: `|_pause=4|`. When this value is set, the sound is repeated as many times as specified.
 
 ## Behavior
-A sound event always takes up one beat unless if it's followed by a `|!combine|` action. When a `|!combine|` action is used the sound doesn't increment the placement timer and the next sound is played at the same time.
+A sound event always takes up one beat unless if it's followed by a `|!combine|` action. When a `|!combine|` action is used the sound doesn't increment the placement timer and the next sound is played at the same time. Here's an example where all sound play at the same time:
+
+```ruby
+|🎸@1|!combine|mariopaint_flower@1|!combine|mariopaint_luigi@-19%22.5|
+```
 
 # The Action Event
+![image](https://github.com/t1stm/ThirtyDollarTools/assets/88944096/8347f782-ee62-40cd-828c-67c9259e7da7)
+
 These events affect playback in other ways. Some actions only affect the playback visually, and will be in another category.
 
 ## The Combine Action
-It's saved like this: `!combine`. By itself it doesn't do anything and multiple uses of it, won't make a difference. It makes a sound that has `|!combine|`
-after it to not change the placement timer.
+It's saved like this: `|!combine|`. By itself it doesn't do anything and multiple uses of it, won't make a difference. It makes a sound that has `|!combine|` after it to not change the placement timer.
 
 ## The Stop Action
 It's saved like this: `|!stop@4|` / `|!stop@0.25|` / `|!stop@n|`. When called, it makes it so that the next sound is played after n beats.
