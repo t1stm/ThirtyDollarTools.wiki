@@ -12,10 +12,10 @@ Currently the only way to use these custom events is to edit the TDW sequence fi
 This isn't really an event, but given how the Thirty Dollar Website parses sequences, it's counted as an event. The comment disappears entirely when the sequence calculation stage is reached. You make a comment using a hash with a space after it `# |`. Here's an example.
 
 ```ruby
-# Epic comment here. Feast your eyes upon thee commenteer.
-They also support multiple lines until a pipe has been reached |
-# On no! A pipe symbol |
-# Currently you cannot use a pipe symbol in a comment itself |
+# 
+Epic commented information here. Feast your eyes upon thee commenteer.
+Multiple lines are supported until a pipe has invaded the castle
+On no! A pipe symbol, run! |
 
 !speed@128|!speed@2@x|
 boom@1|_pause=3|!divider|
