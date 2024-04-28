@@ -25,7 +25,7 @@ boom@1|_pause=3|!divider|
 Allows you to create a [shorthand](https://en.wikipedia.org/wiki/Shorthand) for a combination of sounds and events.
 
 ### Defining
-To define an event you have two custom events you have to use. You start a define window with `|#define(name)|` and replace `name` with an actual name you want to use. One thing to keep in mind is that using a name that is already used by a sound will result in the sound being used.
+To define a shorthand you have two custom events you have to use. You start a define window with `|#define(name)|` and replace `name` with an actual name you want to use. One thing to keep in mind is that using a name that is already used by a sound will result in the sound being used.
 Once you have added all events that the shorthand will put, you end the define window with the event `|#enddefine|`
 
 Here's a full example of a define.
