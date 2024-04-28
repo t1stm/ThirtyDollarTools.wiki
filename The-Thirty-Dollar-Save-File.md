@@ -64,7 +64,7 @@ For all sounds the `@` value represents the pitch up/down. The pitch up / down p
 
 ### The `%` value
 Following the `@` value you can also see some sounds like this one too: `|mariopaint_luigi@-14%22.5|`
-The % value here represents the sound's individual volume. When played, the sounds takes in the global volume and multiplies it by its volume / 100.
+The % value here represents the sound's individual volume. When played, the sounds takes in the global volume and multiplies it by its (individual volume / 100). `final_volume = global_volume * (individual_volume / 100)`
 
 ### The `=` value
 A sound can also have `=` as a value which looks like this: `|_pause=4|`. When this value is set, the sound is repeated as many times as specified.
