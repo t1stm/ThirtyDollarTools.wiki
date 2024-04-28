@@ -6,7 +6,7 @@ The formatting of the events is a bit different to not fully break compatibility
 
 Currently the only way to use these custom events is to edit the TDW sequence files directly, but in the near future, the [Thirty Dollar Visualizer](https://github.com/t1stm/ThirtyDollarTools/blob/master/ThirtyDollarVisualizer/README.md) will support editing sequences and will also include support for the TDWex events.
 
-# All TDWex events
+# TDWex Events
 
 ## Comments
 This isn't really an event, but given how the Thirty Dollar Website parses sequences, it's counted as an event. The comment disappears entirely when the sequence calculation stage is reached. You make a comment using a hash with a space after it `# |`. Here's an example.
@@ -47,4 +47,34 @@ Example:
 !speed@128|!speed@2@x|!divider|
 
 cool_sound|cool_sound@-2|!combine|cool_sound@4%50| # and continuing ...
+```
+
+## The Individual Cut Event
+This event acts like the Thirty Dollar Website's `|!cut|` event but only cuts the sound you specify.
+Example:
+
+```
+boom|!combine|mariopaint_car|!combine|mariopaint_plane|!combine|mariopaint_flower|
+#icut(boom)|# cuts the boom |
+_pause|
+#icut(mariopaint_flower, mariopaint_car)|# cuts both mariopaint_flower and mariopaint_car |
+```
+
+## The Bookmark Event
+This event sets a bookmark in the Thirty Dollar Visualizer which points to where it's placed.
+Example:
+```
+boom|boom|boom|#bookmark(1)|boom| # when pressing the number 1 in the visualizer, it seeks to the last boom. |
+```
+
+# TDWex Modifiers
+
+## The Pan Modifier
+This is a new addition to sounds. This modifier pans the audio of the sample for the left and right channels. It accepts values from `-1` (100% left - 0% right) to `1` (100% right - 0% left), and by default it's set to `0` (equal audio on both channels) on all events. This addition is the only save breaking addition from the Thirty Dollar Tools, but in my opinion it should be added to the Thirty Dollar Website itself. Here's an example on how to use it.
+
+```
+boom@1%150^1| # a boom pitched 1 semitone up, with a volume of 150% playing only on the right channel |
+boom@1%150^-1| # a boom pitched 1 semitone up, with a volume of 150% playing only on the left channel |
+boom@-1%120^0.8| # a boom pitched 1 semitone down, with a volume of 120% mostly audible on the right channel, but can be still heard from the left channel|
+boom@-1%120^-0.8| # a boom pitched 1 semitone down, with a volume of 120% mostly audible on the left channel, but can be still heard from the right channel|
 ```
