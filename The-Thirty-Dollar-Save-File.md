@@ -23,7 +23,7 @@ In the Thirty Dollar Website there are two types of _"events"_ which it can proc
 These events also have special values after them that change their behavior. In the Thirty Dollar Website Save Format, all events are separated with the pipe: `|` symbol. 
 
 ## Additional values.
-Almost every sound / action in the Thirty Dollar Website has unique values that are saved alongside it. The event and the value are separated with the `@` character: `sound@1`
+Almost every sound / action in the Thirty Dollar Website has unique values that are saved alongside it. The event and the value are separated with the `@` character: `sound@1`. Some events also have a second `@` character to further specify the scaling method they use. The Thirty Dollar Website only supports addition `@3@+` / `@-3@+` and multiplication `@3@x`.
 
 I'll now explain in detail the two types of events and their parameters.
 
@@ -73,4 +73,46 @@ A sound can also have `=` as a value which looks like this: `|_pause=4|`. When t
 A sound event always takes up one beat unless if it's followed by a `|!combine|` action. When a `|!combine|` action is used the sound doesn't increment the placement timer and the next sound is played at the same time.
 
 # The Action Event
-If you're reading this, I'll add this section later.
+These events affect playback in other ways. Some actions only affect the playback visually, and will be in another category.
+
+## The Combine Action
+It's saved like this: `!combine`
+
+## The Stop Action
+It's saved like this: `|!stop@4|` / `|!stop@0.25|` / `|!stop@n|`. When called, it makes it so that the next sound is played after n beats.
+It should be noted that if the sound before the stop action isn't with a combine tag, it will still add 1 beat to the timing.
+
+## The Loop Once Action
+It's saved like this: `|!loop|`. It goes to the last seen loop target `!looptarget`, on the same beat as it's called. This action ignores all values passed to it.
+
+## The Loop Many Action
+It's saved like this: `|!loopmany@3|`. Same as the loop once action, but repeats that multiple times. In this case it repeats three times.
+
+## The Go To Target / Jump To Action
+It's saved like this: `|!jump@3|`. It jumps to a given jump target `!target@3`, on the same beat.
+
+## The Cut Action
+It's saved like this: `|!cut|`. Stops all currently playing sounds. It doesn't read any values passed to it.
+
+## The Transpose Action
+It's saved like this: `|!transpose@1|` `|!transpose@2@+|` `|!transpose@3@x|`. Changes the pitch of all next sounds by a value with an optional scaling method.
+
+## The Set Tempo / Set BPM Action
+It's saved like this: `|!speed@330|` `|!speed@50@+|` `|!speed@2@x|`. Changes the BPM (Beats Per Minute) calculation for the next sound. Accepts an optional scaling method.
+
+## The Set Volume Action
+It's saved like this: `|!volume@90|` `|!volume@50@+|` `|!volume@0.9@x|`. Immediately changes the global volume for all next sounds.
+
+## The Start Position Action
+It's saved like this: `!startpos`. Sets the starting position of the sequence to its current position.
+
+## Visual Actions
+
+### The Flash Action
+It's saved like this: `|!flash|`. It briefly flashes the screen white. It doesn't read any values.
+
+### The Background Action
+It's saved like this: `|!bg@#abacad,1|`. Changes the background color after a given time. The format is the color you want to change to in hex, separated by a comma and then the time in seconds the change will take to complete.
+
+### The Pulse Action
+It's saved like this: `|!pulse@1,1|` `|!pulse@x,y|`. Quickly zooms in and out the screen for x times, with y frequency in beats.
