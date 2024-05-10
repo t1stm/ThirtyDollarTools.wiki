@@ -67,7 +67,7 @@ Following the `@` value you can also see some sounds like this one too: `|mariop
 The % value here represents the sound's individual volume. When played, the sounds takes in the global volume and multiplies it by its (individual volume / 100). `final_volume = global_volume * (individual_volume / 100)`
 
 ### The `=` value
-A sound can also have `=` as a value which looks like this: `|_pause=4|`. When this value is set, the sound is repeated as many times as specified.
+A sound can also have `=` as a value which looks like this: `|_pause=4|`. When this value is set, the sound is played as many times as specified.
 
 ## Behavior
 A sound event always takes up one beat unless if it's followed by a `|!combine|` action. When a `|!combine|` action is used the sound doesn't increment the placement timer and the next sound is played at the same time. Here's an example where all sound play at the same time:
