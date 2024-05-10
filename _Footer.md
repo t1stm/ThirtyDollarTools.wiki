@@ -1,4 +1,4 @@
-# Keep in mind that anything mentioned in this wiki, **can be subject to change**, either by **me** or **GD Colon**. 
+# Keep in mind that anything mentioned in this wiki and project, **can be subject to change**, made either by **me** or **GD Colon**. 
 
 **I'll generally follow all changes Colon makes** with his project, but my custom additions are under my control and if I see that something is implemented, but appears / behaves buggy I'll change how it's implemented. 
 
