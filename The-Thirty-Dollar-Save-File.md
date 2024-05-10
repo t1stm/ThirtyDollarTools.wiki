@@ -89,7 +89,7 @@ It's saved like this: `|!stop@4|` / `|!stop@0.25|` / `|!stop@n|`. When called, i
 It should be noted that if the sound before the stop action isn't with a combine tag, it will still add 1 beat to the timing.
 
 ## The Loop Once Action
-It's saved like this: `|!loop|`. It goes to the last seen loop target `|!looptarget|`, on the same beat as it's called. This action ignores all values passed to it.
+It's saved like this: `|!loop|`. It goes to the last seen **Loop Target Action** `|!looptarget|`, on the same beat as it's called. This action ignores all values passed to it.
 
 ## The Loop Many Action
 It's saved like this: `|!loopmany@3|`. Same as the loop once action, but repeats that multiple times. In this case it repeats three times.
