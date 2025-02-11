@@ -104,7 +104,7 @@ It's saved like this: `|!cut|`. Stops all currently playing sounds. It doesn't r
 It's saved like this: `|!transpose@1|` `|!transpose@2@+|` `|!transpose@3@x|`. Changes the pitch of all next sounds by a value with an optional scaling method.
 
 ## The Set Tempo / Set BPM Action
-It's saved like this: `|!speed@330|` `|!speed@50@+|` `|!speed@2@x|`. Changes the BPM (Beats Per Minute) calculation for the next sound. Accepts an optional scaling method.
+It's saved like this: `|!speed@330|` `|!speed@50@+|` `|!speed@2@x|` `|!speed@3@/|`. Changes the BPM (Beats Per Minute) calculation for the next sound. Accepts an optional scaling method.
 
 ## The Set Volume Action
 It's saved like this: `|!volume@90|` `|!volume@50@+|` `|!volume@0.9@x|`. Immediately changes the global volume for all next sounds.
