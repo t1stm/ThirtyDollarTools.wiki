@@ -90,7 +90,8 @@ boom@-1%120^-0.8| # a boom pitched 1 semitone down, with a volume of 120% mostly
 
 ## The Divide Value Scale
 All events that support addition and multiplication, also support division ~~with the `/` slash symbol in the ThirtyDollarTools~~
-Edit: 11 Feb 2025. The Thirty Dollar Website now natively supports division by holding ALT + Multiply button in the tempo dialog.
+
+Edit: 11 Feb 2025. The Thirty Dollar Website now natively supports division by holding ALT + Multiply button in the tempo dialog. This is no longer an exclusive feature of the Tools.
 
 Example:
 `|!speed@3@x|boom|boom|boom|boom|!speed@3@/|`
