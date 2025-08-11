@@ -69,6 +69,21 @@ The % value here represents the sound's individual volume. When played, the soun
 ### The `=` value
 A sound can also have `=` as a value which looks like this: `|_pause=4|`. When this value is set, the sound is played as many times as specified.
 
+### The Pan Modifier
+Added in the 8 Aug 2025 update to the TDW beta, this modifier pans the audio of the sample for the left and right channels. It uses the `^` "caret" symbol.
+
+#### Values
+It accepts values from `-100` (100% left - 0% right) to `100` (100% right - 0% left), and by default it's set to `0` (equal audio on both channels) on all events. Here's an example on how to use it.
+
+#### Usage
+
+```ruby
+boom@1%150^1| # a boom pitched 1 semitone up, with a volume of 150% playing only on the right channel |
+boom@1%150^-1| # a boom pitched 1 semitone up, with a volume of 150% playing only on the left channel |
+boom@-1%120^0.8| # a boom pitched 1 semitone down, with a volume of 120% mostly audible on the right channel, but can be still heard from the left channel|
+boom@-1%120^-0.8| # a boom pitched 1 semitone down, with a volume of 120% mostly audible on the left channel, but can be still heard from the right channel|
+```
+
 ## Behavior
 A sound event always takes up one beat unless if it's followed by a `|!combine|` action. When a `|!combine|` action is used the sound doesn't increment the placement timer and the next sound is played at the same time. Here's an example where all sounds play at the same time:
 
