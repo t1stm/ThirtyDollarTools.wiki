@@ -69,7 +69,7 @@ The % value here represents the sound's individual volume. When played, the soun
 ### The `=` value
 A sound can also have `=` as a value which looks like this: `|_pause=4|`. When this value is set, the sound is played as many times as specified.
 
-### The Pan Modifier
+### The `^` value / Pan Modifier
 Added in the 8 Aug 2025 update to the TDW beta, this modifier pans the audio of the sample for the left and right channels. It uses the `^` "caret" symbol.
 
 #### Values
