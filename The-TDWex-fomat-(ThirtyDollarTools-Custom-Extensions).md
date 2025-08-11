@@ -51,6 +51,8 @@ cool_sound|cool_sound@-2|!combine|cool_sound@4%50| # and continuing ...
 
 ## The Individual Cut Event
 This event acts like the Thirty Dollar Website's `|!cut|` event but only cuts the sound you specify.
+EDIT 11 Aug 2025: This event is to be deprecated in the near future as it's already implemented in the Thirty Dollar Website beta. See the save format wiki page for more information.
+
 Example:
 
 ```ruby
@@ -72,7 +74,7 @@ boom| # when pressing the number 1 in the visualizer, it seeks to the last boom.
 ```
 
 # TDWex Modifiers
-NOTE: As of 9 Aug 2025, all modifiers in the TDWex are implemented in the TDW. 
+EDIT 11 Aug 2025: As of 9 Aug 2025, all modifiers initially added in TDWex are implemented in the TDW. 
 Check the save format wiki page for more info.
 
 ## The Pan Modifier (TDWex Legacy)
