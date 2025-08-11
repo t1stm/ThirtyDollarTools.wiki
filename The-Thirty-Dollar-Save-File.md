@@ -113,7 +113,7 @@ It's saved like this: `|!loopmany@3|`. Same as the loop once action, but repeats
 It's saved like this: `|!jump@3|`. It jumps to a given jump target `|!target@3|`, on the same beat.
 
 ## The Cut Action
-It's saved like this: `|!cut|` `|!cut@boom|`. Stops all currently playing sounds. It also optionally accepts a sound as its value.
+It's saved like this: `|!cut|` `|!cut@boom|`. Stops all currently playing sounds. It also optionally accepts a sound as its value to only cut that sound in the sequence.
 
 ## The Transpose Action
 It's saved like this: `|!transpose@1|` `|!transpose@2@+|` `|!transpose@3@x|`. Changes the pitch of all next sounds by a value with an optional scaling method.
