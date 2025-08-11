@@ -72,8 +72,10 @@ boom| # when pressing the number 1 in the visualizer, it seeks to the last boom.
 ```
 
 # TDWex Modifiers
+NOTE: As of 9 Aug 2025, all modifiers in the TDWex are implemented in the TDW. 
+Check the save format wiki page for more info.
 
-## The Pan Modifier
+## The Pan Modifier (TDWex Legacy)
 This is a new addition to sounds. This modifier pans the audio of the sample for the left and right channels. It uses the `^` "caret" symbol.
 
 ### Values
@@ -87,11 +89,3 @@ boom@1%150^-1| # a boom pitched 1 semitone up, with a volume of 150% playing onl
 boom@-1%120^0.8| # a boom pitched 1 semitone down, with a volume of 120% mostly audible on the right channel, but can be still heard from the left channel|
 boom@-1%120^-0.8| # a boom pitched 1 semitone down, with a volume of 120% mostly audible on the left channel, but can be still heard from the right channel|
 ```
-
-## The Divide Value Scale
-All events that support addition and multiplication, also support division with the `/` slash symbol ~~in the ThirtyDollarTools~~
-
-Edit: 11 Feb 2025. The Thirty Dollar Website now natively supports division by holding ALT + Multiply button in the tempo dialog. This is no longer an exclusive feature of the Tools.
-
-Example:
-`|!speed@3@x|boom|boom|boom|boom|!speed@3@/|`
