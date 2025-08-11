@@ -49,7 +49,7 @@ Example:
 cool_sound|cool_sound@-2|!combine|cool_sound@4%50| # and continuing ...
 ```
 
-## The Individual Cut Event
+## The Individual Cut Event (TDWex Legacy)
 This event acts like the Thirty Dollar Website's `|!cut|` event but only cuts the sound you specify.
 EDIT 11 Aug 2025: This event is to be deprecated in the near future as it's already implemented in the Thirty Dollar Website beta. See the save format wiki page for more information.
 
