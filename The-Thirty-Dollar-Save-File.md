@@ -23,7 +23,7 @@ In the Thirty Dollar Website there are two types of _"events"_ which it can proc
 These events also have special values after them that change their behavior. In the Thirty Dollar Website Save Format, all events are separated with the pipe: `|` symbol. 
 
 ## Additional values.
-Almost every sound / action in the Thirty Dollar Website has unique values that are saved alongside it. The event and the value are separated with the `@` character: `sound@1`. Some events also have a second `@` character to further specify the scaling method they use. The Thirty Dollar Website only supports addition `@3@+` / `@-3@+` and multiplication `@3@x`.
+Almost every sound / action in the Thirty Dollar Website has unique values that are saved alongside it. The event and the value are separated with the `@` character: `sound@1`. Some events also have a second `@` character to further specify the scaling method they use. The Thirty Dollar Website only supports addition `@3@+` / `@-3@+` and multiplication `@3@x`. Added in the 8 Aug 2025 update, the TDW also supports division `@3@/`.
 
 I'll now explain in detail the two types of events and their parameters.
 
@@ -54,7 +54,7 @@ As its name suggests, this event plays a sound on the Thirty Dollar Website. The
     { "id": "zunpet", "emoji": "🎺", "name": "ZUNpet", "source": "Touhou", "tags": ["note"] },
 ]
 ```
-In the JSON file you can see two fields, which are important for the save format. The "id" and "emoji". In the save format, sounds with emojis are stored using their designated emoji: `|🎸|`. You can also notice that some sounds don't have an emoji representing them. In that case they are stored in the save file with their id: `|mariopaint_flower|`
+In the JSON file you can see two fields, which are important for the save format. The "id" and "emoji". In the save format, sounds with emojis are stored using their designated emoji: `|🎸|`. You can also notice that some sounds don't have an emoji representing them. In that case they are stored in the save file with their id: `|mariopaint_flower|`. In the 8 Aug 2025 TDW beta update a field called `useID` was added that forces the sound to use the sound's ID no matter if an emoji is used or not.
 
 ## Sound Values
 
@@ -78,10 +78,10 @@ It accepts values from `-100` (100% left - 0% right) to `100` (100% right - 0% l
 #### Usage
 
 ```ruby
-boom@1%150^1| # a boom pitched 1 semitone up, with a volume of 150% playing only on the right channel |
-boom@1%150^-1| # a boom pitched 1 semitone up, with a volume of 150% playing only on the left channel |
-boom@-1%120^0.8| # a boom pitched 1 semitone down, with a volume of 120% mostly audible on the right channel, but can be still heard from the left channel|
-boom@-1%120^-0.8| # a boom pitched 1 semitone down, with a volume of 120% mostly audible on the left channel, but can be still heard from the right channel|
+boom@1%150^100| # a boom pitched 1 semitone up, with a volume of 150% playing only on the right channel |
+boom@1%150^-100| # a boom pitched 1 semitone up, with a volume of 150% playing only on the left channel |
+boom@-1%120^80| # a boom pitched 1 semitone down, with a volume of 120% mostly audible on the right channel, but can be still heard from the left channel|
+boom@-1%120^-80| # a boom pitched 1 semitone down, with a volume of 120% mostly audible on the left channel, but can be still heard from the right channel|
 ```
 
 ## Behavior
